@@ -228,9 +228,9 @@ struct ChannelReadUpdaterMiddleware: EventMiddleware {
             return .messageIsThreadReply
         }
 
-        if message.type == .system {
-            return .messageIsSystem
-        }
+        // if message.type == .system {
+        //     return .messageIsSystem
+        // }
 
         if message.isShadowed {
             return .messageIsShadowed
